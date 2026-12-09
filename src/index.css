@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #fff6e5;
+  --color-ink: #141026;
+  --color-gold: #e8c57c;
+  --color-gold-deep: #b08a3e;
+  --color-luck: #8f6fd8;
+  --color-night: #141026;
+  --color-night-2: #1e1838;
+  --color-mist: #a79bd8;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+  background: var(--color-night);
+  color: var(--color-cream);
+}
+
+.font-fortune {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.fcw-drift {
+  animation: drift 26s linear infinite;
+}
+.fcw-rev {
+  animation-direction: reverse;
+  animation-duration: 32s;
+}
